@@ -1,0 +1,21 @@
+<h1>My Dashboard</h1>
+<p>Welcome, <%= current_user.name %>!</p>
+
+<%= link_to "Create New Entry", new_entry_record_path %>
+
+<hr>
+
+<h2>My Entries</h2>
+
+<% if @my_entry_records.any? %>
+  <% @my_entry_records.each do |entry_record| %>
+    <div class="entry-summary" style="border: 1px solid #ccc; padding: 10px; margin-bottom: 10px;">
+      
+      <h3>Entry for: <%= entry_record.access_need.name %></h3>
+      <p><strong>IEP Goal:</strong> <%= entry_record.iep_goal.name %></p>
+
+    </div>
+  <% end %>
+<% else %>
+  <p>You haven't created any entries yet. Get started by clicking the button above!</p>
+<% end %>

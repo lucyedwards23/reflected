@@ -1,0 +1,39 @@
+<%= form_with(model: @entry_record) do |f| %>
+
+  <%# ... (error messages block stays the same) ... %>
+
+  <div>
+    <%= f.label :access_need_id, "Select an Access Need" %><br>
+    <%= f.collection_select :access_need_id, AccessNeed.all, :id, :name, { prompt: 'Please select' } %>
+  </div>
+
+  <div>
+    <%= f.label :iep_goal_id, "Select an IEP Goal" %><br>
+    <%= f.collection_select :iep_goal_id, IePgoal.all, :id, :name, { prompt: 'Please select' } %>
+  </div>
+
+  <div>
+    <%= f.label :education_level_id, "Select an Education Level" %><br>
+    <%= f.collection_select :education_level_id, EducationLevel.all, :id, :name, { prompt: 'Please select' } %>
+  </div>
+
+  <div>
+    <%= f.label :intervention_helped, "What interventions helped?" %><br>
+    <%= f.text_area :intervention_helped, rows: 5 %>
+  </div>
+
+  <div>
+    <%= f.label :intervention_not_helped, "What interventions didn't help?" %><br>
+    <%= f.text_area :intervention_not_helped, rows: 5 %>
+  </div>
+
+  <div>
+    <%= f.check_box :is_public %>
+    <%= f.label :is_public, "Make this entry visible to the public?" %>
+  </div>
+
+  <div>
+    <%= f.submit %>
+  </div>
+
+<% end %>

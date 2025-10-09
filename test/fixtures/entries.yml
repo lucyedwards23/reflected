@@ -1,0 +1,19 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  intervention_helped: MyText
+  intervention_not_helped: MyText
+  is_public: false
+  user: one
+  access_needs: one
+  iep_goal: one
+  education_level: one
+
+two:
+  intervention_helped: MyText
+  intervention_not_helped: MyText
+  is_public: false
+  user: two
+  access_needs: two
+  iep_goal: two
+  education_level: two
