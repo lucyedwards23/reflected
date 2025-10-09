@@ -1,0 +1,2 @@
+class AccessNeed < ApplicationRecord
+end
