@@ -9,3 +9,16 @@
  * Consider organizing styles into separate files for maintainability.
  */
  @import "bootstrap";
+
+ .navbar-dark-blue {
+  background-color: #0b325e; /* A dark navy blue */
+}
+
+.navbar-dark-blue .nav-link {
+  color: #ffffff; 
+}
+
+/* This makes the link a brighter white when you hover over it */
+.navbar-dark-blue .nav-link:hover {
+  color: #ffffff; /* Pure white */
+}
